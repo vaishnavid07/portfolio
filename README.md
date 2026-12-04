@@ -1,78 +1,67 @@
 # Vaishnavi Deshmukh | Developer Portfolio
 
-A personal developer portfolio built using **React and Vite** to showcase my technical skills, professional experience, projects, and achievements.
+A personal developer portfolio built with **React and Vite** to showcase my technical skills, professional experience, projects, and education.
 
-The portfolio is designed with a clean, modern, and responsive interface to provide recruiters and potential collaborators with an overview of my development journey and work.
+The design is clean, modern, and responsive, giving recruiters and collaborators a quick overview of my work with React JS, React Native, and AI integrations.
 
 ## 🚀 Tech Stack
 
 - **Frontend:** React.js
 - **Build Tool:** Vite
-- **Styling:** CSS3
+- **Styling:** CSS3 (light and dark mode)
 - **Language:** JavaScript
-- **Deployment:** Vercel / Netlify
+- **Deployment:** Cloudflare Pages
 
 ## ✨ Features
 
-- Modern and responsive portfolio design
-- Professional introduction and profile section
-- Technical skills and expertise showcase
-- Projects and development work
-- Professional experience and achievements
-- Social profile integration
+- Responsive layout for mobile, tablet, and desktop
+- Light and dark theme support
+- Profile summary with key highlights
+- Skills section highlighting React JS and React Native
+- Experience timeline
+- Project showcase
+- Education and certifications
+- Contact section
 - Optimized production build
 
 ## 📁 Project Structure
 
 ```text
-portfolio/
-├── public/
+vaishnavi-portfolio/
 ├── src/
 │   ├── data.js        # Portfolio content and profile information
-│   ├── App.jsx        # Main application component
-│   └── index.css      # Global styles and styling
+│   ├── App.jsx        # Page sections and layout
+│   ├── main.jsx       # Application entry point
+│   └── index.css      # Global styles
 ├── index.html
 ├── package.json
 └── vite.config.js
 ```
 
-## 💻 Getting Started
-
-Follow these steps to run the project locally.
+## 💻 Running Locally
 
 ### Prerequisites
 
-- Node.js (LTS version recommended)
-- npm (Node Package Manager)
-- Git
+- Node.js (LTS version)
+- npm
 
-### Installation
+### Steps
 
-1. Clone the repository:
+1. Open the project folder in your terminal.
 
-   ```bash
-   git clone <your-repository-url>
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd portfolio
-   ```
-
-3. Install dependencies:
+2. Install dependencies:
 
    ```bash
    npm install
    ```
 
-4. Start the development server:
+3. Start the development server:
 
    ```bash
    npm run dev
    ```
 
-5. Open the application in your browser:
+4. Open the app in your browser:
 
    ```text
    http://localhost:5173
@@ -80,24 +69,18 @@ Follow these steps to run the project locally.
 
 ## 🛠️ Customization
 
-The portfolio content and styling can be easily customized.
-
-- **Personal Information:** Update `src/data.js` to modify profile details, skills, experience, and projects.
-- **Social Profiles:** Add your LinkedIn and GitHub profile URLs in the `profile` section of `src/data.js`.
-- **Application Components:** Modify `src/App.jsx` to update the portfolio layout and functionality.
-- **Styling:** Update `src/index.css` to customize colors, typography, spacing, and responsive layouts.
+- **Content:** Edit `src/data.js` to update profile details, skills, experience, and projects.
+- **Social links:** Add your LinkedIn and GitHub URLs to the `profile` object in `src/data.js`. The buttons appear in the Contact section once they have a value.
+- **Layout:** Edit `src/App.jsx` to change the page sections.
+- **Styling:** Edit `src/index.css` to change colors, typography, and spacing.
 
 ## 📦 Production Build
-
-To generate an optimized production build, run:
 
 ```bash
 npm run build
 ```
 
-The production-ready files will be generated in the `dist/` directory.
-
-To preview the production build locally:
+The production files are generated in the `dist/` folder. To preview them locally:
 
 ```bash
 npm run preview
@@ -105,31 +88,23 @@ npm run preview
 
 ## 🌐 Deployment
 
-The portfolio can be deployed using platforms such as:
-
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
-
-### Deployment Configuration
+The site is deployed on **Cloudflare Pages** and updates automatically on every push to the `main` branch.
 
 | Setting | Value |
 |---|---|
-| Build Command | `npm run build` |
-| Output Directory | `dist` |
-| Framework | Vite |
+| Framework preset | Vite |
+| Build command | `npm run build` |
+| Output directory | `dist` |
 
-Connect your GitHub repository to your preferred deployment platform and deploy the application.
+The project also works on Vercel and Netlify with the same settings.
 
 ## 📬 Connect With Me
 
-I am open to connecting with fellow developers, exploring opportunities, and collaborating on interesting projects.
-
-- **LinkedIn:** Add your LinkedIn profile URL
-- **GitHub:** Add your GitHub profile URL
-- **Portfolio:** Add your live portfolio URL
+- **Email:** vaishnavi.deshmukh201@gmail.com
+- **LinkedIn:** add your profile URL
+- **GitHub:** https://github.com/vaishnavid07
+- **Portfolio:** add your live URL
 
 ---
 
 **Developed by Vaishnavi Deshmukh**
-
-*Building practical solutions through technology and continuous learning.*
